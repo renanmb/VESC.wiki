@@ -65,13 +65,14 @@ Getting odometry from the VESC
 
 Launch will fail, as we need to specify 5 rosparams:
 
-speed_to_erpm_gain
-speed_to_erpm_offset
-steering_angle_to_servo_gain
-steering_angle_to_servo_offset
-wheelbase
+* speed_to_erpm_gain
+* speed_to_erpm_offset
+* steering_angle_to_servo_gain
+* steering_angle_to_servo_offset
+* wheelbase
+
 These can be set manually via CLI by running:
-rosparam set speed_to_erpm_gain -1664
+`rosparam set speed_to_erpm_gain -1664`
 
 erpm gain of -1664 is what the VESC + MST is currently tuned for. offset should be 0, may go back to investigate whether we can use this to account for steady-state error
 
@@ -79,9 +80,9 @@ TODO: set the rosparams from the .launch file, using a .xml list
 
 once these params are set, the node should launch properly. The node publishes on the /odom_vesc topic a nav_msgs/Odometry message.
 
-If you echo it, it will be empty, until you publish on BOTH the /commands/motor/speed and /commands/servo/position topics.
+If you echo it, it will be empty, until you publish on BOTH the `/commands/motor/speed` and `/commands/servo/position` topics.
 
-rostopic echo /odom_vesc --noarr
+`rostopic echo /odom_vesc --noarr`
 
 It will also publish a transform from base_link to the odom frame.
 
