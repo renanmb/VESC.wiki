@@ -12,9 +12,9 @@ Once installed, catkin_make
 
 The vesc_driver package establishes a connection to the VESC via UART.
 
-Be sure to check the default port in the launch file: roscd vesc_driver/launch
+Be sure to check the default port in the launch file: `roscd vesc_driver/launch`
 
-Edit the vesc_driver_node.launch file. Once done, do roslaunch vesc_driver vesc_driver_node.launch
+Edit the v`esc_driver_node.launch` file. Once done, do `roslaunch vesc_driver vesc_driver_node.launch`
 
 Now, do a rostopic list and you will be able to see several topics be published/listened on
 
