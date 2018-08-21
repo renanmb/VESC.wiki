@@ -26,9 +26,13 @@ https://vesc-project.com/vesc_tool
 
 **Problems encountered:**
 After running:
+
 `sudo apt-get remove binutils-arm-none-eabi gcc-arm-none-eabi`
+
 I got the error messages:
+
 `E: Could not get lock /var/lib/dpkg/lock - open (11 Resource temporarily unavailable) `
+
 `E: Unable to lock the administration directory (/var/lib/dpkg/) is another process using it?`
 
 Solved by following: https://askubuntu.com/questions/15433/unable-to-lock-the-administration-directory-var-lib-dpkg-is-another-process
