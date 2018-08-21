@@ -67,17 +67,24 @@ A consequence of that move is that existing users of the old PPA are not automat
 Step 1: Inside Ubuntu, open a terminal and input
               `sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa`
               to add the new PPA
+
 Step 2: Input `sudo add-apt-repository -r ppa:terry.guo/gcc-arm-embedded`
               to remove the old PPA
+
 Step 3: Input `sudo apt-get update `
               to update apt's database
+
 Step 4: Input `sudo apt-get remove gcc-arm-none-eabi`
               to remove the 2015Q3 GCC 4.9 package
+
 Step 5: Input `sudo apt-get install gcc-arm-embedded`
               to install the 2015Q4 GCC 5 release
+
 These steps only need to be performed once: upgrade to future release will be done automatically after that.
 
 BLDC Tool keeps giving connection errors:
 Serial error 2
+
 It is most likely that you need to add yourself to the dialout group:
+
 `sudo adduser $USER dialout`
