@@ -82,9 +82,8 @@ Step 5: Input `sudo apt-get install gcc-arm-embedded`
 
 These steps only need to be performed once: upgrade to future release will be done automatically after that.
 
-BLDC Tool keeps giving connection errors:
+If BLDC Tool keeps giving connection errors:
 Serial error 2
 
 It is most likely that you need to add yourself to the dialout group:
-
 `sudo adduser $USER dialout`
